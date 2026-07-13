@@ -1,12 +1,31 @@
 # 🚀 CareerPilot AI
 
-> A modern AI-powered Career Dashboard that helps students and job seekers optimize their resumes, improve LinkedIn profiles, track job applications, analyze skill gaps, and visualize career progress through an intuitive frontend experience.
+> An AI-powered career dashboard built for the **Build The Next Big UI Hackathon 2026** organized by **TechVerse Solutions**.
+
+CareerPilot AI is a modern frontend application designed to help students and job seekers manage every stage of their career journey through a clean, intuitive, and responsive interface.
+
+🌐 **Live Demo:** https://careerpilot-ai-eight-mauve.vercel.app/
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)
 ![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite)
 ![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3-06B6D4?logo=tailwindcss)
 ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-Animations-black)
 ![License](https://img.shields.io/badge/License-MIT-green)
+
+---
+
+## 🏆 Hackathon Achievement
+
+Built for **Build The Next Big UI 2026** by TechVerse Solutions.
+
+🥇 **Rank 13** among **1,148 registered participants**.
+[Results Site]([url](https://unstop.com/hackathons/build-the-next-big-ui-techverse-solutions-1702167/case-submissions/813619?utm_campaign=site-emails&utm_medium=d2c-automated&utm_source=result-out-build-the-next-big-ui-techverse-solutions))
+
+[Proof]([url](https://drive.google.com/file/d/1pOpeZLSrK48M-cShqB9iJOV1NrRQjV5X/view?usp=drive_link))
+
+The competition focused on creating innovative frontend experiences with modern UI/UX design, responsiveness, and usability.
+
+[Certificate]([url](https://drive.google.com/file/d/129b3aSHN6devEfmIzEYugz-fLEBDDS2S/view?usp=drive_link))
 
 ---
 
