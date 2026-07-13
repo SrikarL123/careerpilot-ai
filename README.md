@@ -21,11 +21,11 @@ Built for **Build The Next Big UI 2026** by TechVerse Solutions.
 🥇 **Rank 13** among **1,148 registered participants**.
 [Results Site]([url](https://unstop.com/hackathons/build-the-next-big-ui-techverse-solutions-1702167/case-submissions/813619?utm_campaign=site-emails&utm_medium=d2c-automated&utm_source=result-out-build-the-next-big-ui-techverse-solutions))
 
-[Proof]([url](https://drive.google.com/file/d/1pOpeZLSrK48M-cShqB9iJOV1NrRQjV5X/view?usp=drive_link))
+[Proof](https://drive.google.com/file/d/1pOpeZLSrK48M-cShqB9iJOV1NrRQjV5X/view?usp=drive_link)
 
 The competition focused on creating innovative frontend experiences with modern UI/UX design, responsiveness, and usability.
 
-[Certificate]([url](https://drive.google.com/file/d/129b3aSHN6devEfmIzEYugz-fLEBDDS2S/view?usp=drive_link))
+[Certificate](https://drive.google.com/file/d/129b3aSHN6devEfmIzEYugz-fLEBDDS2S/view?usp=drive_link)
 
 ---
 
