@@ -19,7 +19,8 @@ CareerPilot AI is a modern frontend application designed to help students and jo
 Built for **Build The Next Big UI 2026** by TechVerse Solutions.
 
 🥇 **Rank 13** among **1,148 registered participants**.
-[Results Site]([url](https://unstop.com/hackathons/build-the-next-big-ui-techverse-solutions-1702167/case-submissions/813619?utm_campaign=site-emails&utm_medium=d2c-automated&utm_source=result-out-build-the-next-big-ui-techverse-solutions))
+
+[Results Site](https://unstop.com/hackathons/build-the-next-big-ui-techverse-solutions-1702167/case-submissions/813619?utm_campaign=site-emails&utm_medium=d2c-automated&utm_source=result-out-build-the-next-big-ui-techverse-solutions)
 
 [Proof](https://drive.google.com/file/d/1pOpeZLSrK48M-cShqB9iJOV1NrRQjV5X/view?usp=drive_link)
 
